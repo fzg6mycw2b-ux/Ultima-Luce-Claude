@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><title>Ultima Luce • Costa Aurelia</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#161719"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Ultima Luce">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="manifest" href="manifest.webmanifest">
+<style>
+html,body,main,iframe{margin:0;border:0;width:100%;height:100%;overflow:hidden;background:#15171a}
+body{box-sizing:border-box;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+main{position:fixed;inset:0}
+iframe{display:block}
+</style>
+
+</head><body><main></main><script>/* Ultima Luce */
+(()=>{window.luceMusic=(()=>{let t=new Audio("afterglow.mp3");t.loop=!0,t.volume=.59;let e=!0,r=!1;function s(){try{e=sessionStorage.luceSound!=="off",t.currentTime=Number(sessionStorage.lucePosition)||0}catch{}}function a(){e&&!r&&!document.hidden&&t.paused&&t.play().catch(n=>{["NotAllowedError","AbortError"].includes(n.name)||console.warn(n)})}function o(){document.querySelector("iframe")?.contentDocument?.querySelector("#music, #sound")?.setAttribute("aria-pressed",String(e)),e&&!r&&!document.hidden?a():t.pause()}return s(),document.addEventListener("visibilitychange",o),addEventListener("pagehide",()=>{t.pause();try{sessionStorage.lucePosition=t.currentTime}catch{}}),addEventListener("pageshow",n=>{n.persisted&&(s(),o())}),{play:a,sync:o,get enabled(){return e},toggle(){e=!e;try{sessionStorage.luceSound=e?"on":"off"}catch{}o()},pause(n){r=n,o()}}})();var i=document.querySelector("main");function c(){let t=location.pathname.endsWith("/coast.html"),e=document.createElement("iframe");e.title=t?"Costa Aurelia":"La Loggia",document.title="Ultima Luce \u2022 "+e.title,e.allow="autoplay; accelerometer; gyroscope; fullscreen",e.src=(t?"race.html":"gallery.html")+location.search,e.addEventListener("load",()=>e.contentWindow?.focus()),i.replaceChildren(e),luceMusic.pause(!1)}window.openScreen=t=>{history.pushState(null,"",t),c()};addEventListener("popstate",c);c();})();
+</script></body></html>
