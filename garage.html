@@ -123,7 +123,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
  */
-(()=>{var _i=window===parent?null:parent.luceMusic,Zb=_i?parent.luceCurtain:null,_h=()=>{},vh=i=>{_h=i};window.luceLeave=()=>_h();var yh="coast.html";function pl(i,e=!1){if(_i)parent.luceByCar=e;else try{sessionStorage.luceByCar=e?"yes":""}catch{}_i?parent.openScreen(i):location.href=i}if(_i){for(let e of["pointerdown","touchend","click","keydown"])addEventListener(e,_i.play,!0);let i=()=>{parent.luceByCar||_i.race(!1),_i.sync()};document.readyState==="loading"?document.addEventListener("DOMContentLoaded",i):i()}function Sh(){let i=parent.getComputedStyle(parent.document.body);for(let e of["top","right","bottom","left"])document.documentElement.style.setProperty("--inset-"+e,i.getPropertyValue("padding-"+e))}Sh();addEventListener("resize",Sh);/**
+(()=>{var _i=window===parent?null:parent.luceMusic,Zb=_i?parent.luceCurtain:null,_h=()=>{},vh=i=>{_h=i};window.luceLeave=()=>_h();var yh="coast.html";function pl(i,e=!1){if(_i)parent.luceByCar=e;else try{sessionStorage.luceByCar=e?"yes":""}catch{}_i?parent.openScreen(i):location.href=i}if(_i){for(let e of["pointerdown","touchend","click","keydown"])addEventListener(e,_i.play,!0);let i=()=>{parent.luceByCar||_i.hush(!1),_i.sync()};document.readyState==="loading"?document.addEventListener("DOMContentLoaded",i):i()}function Sh(){let i=parent.getComputedStyle(parent.document.body);for(let e of["top","right","bottom","left"])document.documentElement.style.setProperty("--inset-"+e,i.getPropertyValue("padding-"+e))}Sh();addEventListener("resize",Sh);/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
